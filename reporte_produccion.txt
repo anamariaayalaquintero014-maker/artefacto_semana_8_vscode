@@ -1,0 +1,22 @@
+==============================
+REPORTE FINAL DE PRODUCCION
+==============================
+Dias registrados: 1
+Total de leche: 4.00 litros
+Promedio diario de leche: 4.00 litros
+Total de maiz: 3.00 kilos
+Promedio diario de maiz: 3.00 kilos
+Total de yuca: 4.00 kilos
+Promedio diario de yuca: 4.00 kilos
+
+Alertas:
+- La produccion promedio de leche es adecuada.
+- La produccion promedio de maiz es adecuada.
+
+Resumen de dias:
+- Dia con mayor produccion de leche: Dia 1 (4.00 litros)
+- Dia con menor produccion de leche: Dia 1 (4.00 litros)
+- Dia con mayor produccion de maiz: Dia 1 (3.00 kilos)
+- Dia con menor produccion de maiz: Dia 1 (3.00 kilos)
+- Dia con mayor produccion de yuca: Dia 1 (4.00 kilos)
+- Dia con menor produccion de yuca: Dia 1 (4.00 kilos)
